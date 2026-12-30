@@ -1,0 +1,17 @@
+Version,Model,Data,Precision,Recall,F1,Macro F1
+"Enrolment, no fee/debtor",Logistic regression,Train,0.605,0.584,0.594,0.579
+"Enrolment, no fee/debtor",Logistic regression,Test,0.596,0.56,0.577,0.516
+"Enrolment, no fee/debtor",Random forest,Train,0.723,0.758,0.74,0.751
+"Enrolment, no fee/debtor",Random forest,Test,0.54,0.574,0.556,0.509
+"Enrolment, with fee/debtor",Logistic regression,Train,0.708,0.617,0.659,0.611
+"Enrolment, with fee/debtor",Logistic regression,Test,0.686,0.577,0.627,0.553
+"Enrolment, with fee/debtor",Random forest,Train,0.78,0.76,0.77,0.769
+"Enrolment, with fee/debtor",Random forest,Test,0.612,0.616,0.614,0.55
+"+ 1st sem, no fee/debtor",Logistic regression,Train,0.786,0.674,0.725,0.682
+"+ 1st sem, no fee/debtor",Logistic regression,Test,0.787,0.637,0.704,0.655
+"+ 1st sem, no fee/debtor",Random forest,Train,0.894,0.797,0.843,0.832
+"+ 1st sem, no fee/debtor",Random forest,Test,0.725,0.63,0.674,0.632
+"+ 1st sem, with fee/debtor",Logistic regression,Train,0.831,0.721,0.772,0.712
+"+ 1st sem, with fee/debtor",Logistic regression,Test,0.803,0.658,0.723,0.664
+"+ 1st sem, with fee/debtor",Random forest,Train,1.0,1.0,1.0,1.0
+"+ 1st sem, with fee/debtor",Random forest,Test,0.766,0.704,0.734,0.666

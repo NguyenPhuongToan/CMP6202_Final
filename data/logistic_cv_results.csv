@@ -1,0 +1,5 @@
+Version,Dropout precision,Dropout recall,Dropout F1,Macro F1
+"Enrolment, no fee/debtor",0.57,0.547,0.558,0.537
+"Enrolment, with fee/debtor",0.656,0.588,0.62,0.57
+"+ 1st sem, no fee/debtor",0.752,0.652,0.698,0.648
+"+ 1st sem, with fee/debtor",0.799,0.704,0.749,0.683

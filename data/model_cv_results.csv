@@ -1,0 +1,9 @@
+Version,Model,Precision,Recall,F1,Macro F1,Best settings
+"Enrolment, no fee/debtor",Logistic regression,0.57,0.547,0.558,0.537,{'C': 1}
+"Enrolment, no fee/debtor",Random forest,0.566,0.572,0.569,0.544,"{'max_depth': None, 'min_samples_leaf': 5}"
+"Enrolment, with fee/debtor",Logistic regression,0.667,0.588,0.625,0.572,{'C': 0.1}
+"Enrolment, with fee/debtor",Random forest,0.637,0.627,0.632,0.586,"{'max_depth': None, 'min_samples_leaf': 5}"
+"+ 1st sem, no fee/debtor",Logistic regression,0.765,0.66,0.709,0.654,{'C': 0.1}
+"+ 1st sem, no fee/debtor",Random forest,0.757,0.664,0.707,0.659,"{'max_depth': None, 'min_samples_leaf': 5}"
+"+ 1st sem, with fee/debtor",Logistic regression,0.799,0.7,0.746,0.684,{'C': 0.1}
+"+ 1st sem, with fee/debtor",Random forest,0.797,0.728,0.761,0.692,"{'max_depth': None, 'min_samples_leaf': 1}"
